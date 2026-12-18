@@ -1,0 +1,12 @@
+package javabasic;
+
+public class StrRev {
+
+	public static void main(String[] args) {
+String str="SHIVA";
+for(int i=str.length()-1;i>=0;i--) {
+	System.out.print(str.charAt(i));
+}
+	}
+
+}
